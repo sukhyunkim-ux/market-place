@@ -1,0 +1,6 @@
+{
+  "name": "Flitto Data Marketplace",
+  "description": "A high-fidelity mockup of Flitto Data Marketplace, allowing users to search, filter, and inspect premium AI training datasets, download samples, and request custom collections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
